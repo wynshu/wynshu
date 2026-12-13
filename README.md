@@ -1,7 +1,7 @@
 ![Profile views](https://komarev.com/ghpvc/?username=wynshu&label=Profile%20views&color=0e75b6&style=flat)
 
 <p align="center">
-  <img width="640" src="anime.png" alt="anime" />
+  <img width="520" src="anime.png" alt="anime" />
 </p>
 
 <p align="center">
@@ -9,5 +9,5 @@
 </p>
 
 <p align="center">
-  🚧 UNDER CONSTRUCTION 🚧
+  <img width="760" src="construction.png" alt="under construction" />
 </p>
