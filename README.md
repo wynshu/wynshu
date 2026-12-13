@@ -1,16 +1,14 @@
-## Hi there 👋
+![Profile views](https://komarev.com/ghpvc/?username=wynshu&label=Profile%20views&color=0e75b6&style=flat)
 
-<!--
-**wynshu/wynshu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hello, I'm [Wynshu](https://github.com/wynshu) 👋
 
-Here are some ideas to get you started:
+<img width="560" src="https://github-readme-stats.vercel.app/api?username=wynshu&show_icons=true&hide=prs,contribs&include_all_commits=true&custom_title=Wynshu%27s%20GitHub%20Stats&title_color=ffffff&text_color=ffffff&icon_color=ffffff&bg_color=45,f6a192,e65c4d&hide_border=true&card_width=560" alt="Wynshu's GitHub Stats" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+慢慢学习，慢慢创造 ✨<br>
+把喜欢的事情一点点做出来 🐟
+
+---
+
+我的 GitHub：https://github.com/wynshu
+
+我的个人网站仓库：https://github.com/wynshu/wynshu.github.io
