@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  i love code <img width="90" src="https://media1.tenor.com/m/mNpOg2Hs-SEAAAAd/laptop-typing.gif" alt="dog typing" /> and 🐟
+  one bug <img width="90" src="https://media1.tenor.com/m/mNpOg2Hs-SEAAAAd/laptop-typing.gif" alt="dog typing" /> at a time 🐟
 </p>
 
 <p align="center">
